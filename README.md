@@ -23,7 +23,7 @@ This project demonstrates an end-to-end **Security Operations Center (SOC)** wor
 ### 1. Filter Failed Authentication Attempts
 ```spl
 source="udp:5140" "FAIL LOGIN"
-''''
+````
 
 ## 📸 Project Screenshots
 <img width="1356" height="718" alt="Screenshot 2026-12-30 185451" src="https://github.com/user-attachments/assets/de2599fd-8acc-455c-9f29-ca26c2227595" />
