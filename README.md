@@ -1,4 +1,4 @@
- 🛡️ SOC Home Lab: Brute-Force Attack Detection & SIEM Investigation
+ ## Splunk-SOC-BruteForce-Detection-Lab 🛡️ SOC Home Lab: Brute-Force Attack Detection & SIEM Investigation
 
 ## 📌 Project Overview
 This project demonstrates an end-to-end **Security Operations Center (SOC)** workflow—from network setup and log ingestion to attack simulation, SPL log investigation, automated alerting, and executive dashboarding using **Splunk Enterprise**.
